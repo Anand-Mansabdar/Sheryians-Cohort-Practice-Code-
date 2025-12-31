@@ -1,0 +1,16 @@
+*{
+  background-color: rgb(0, 0, 0);
+  color: aliceblue;
+}
+
+.app-container{
+  display: flex;
+}
+
+.content{
+  width: 100%;
+}
+
+.sidebar{
+  min-height: 800px;
+}

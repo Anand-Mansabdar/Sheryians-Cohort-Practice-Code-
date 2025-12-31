@@ -1,0 +1,13 @@
+Data Types :-
+    1. Primitive - Number(10,10.5,10.555), 
+                   String("a", "Anand", "I am anand),
+                   Boolean(true, false),
+                   undefined
+                   null, 
+                   Symbol, 
+                   BigInt(To store huge numbers)
+
+    2. Reference - Arrays, Object, Function
+
+
+-> Prompt stores all the values(including number) in the form of a String

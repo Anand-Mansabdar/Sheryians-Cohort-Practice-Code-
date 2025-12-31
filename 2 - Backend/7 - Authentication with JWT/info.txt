@@ -1,0 +1,4 @@
+POST /register => create user or register a user
+POST /login => check username and password then login 
+GET /user => get user data (protected)
+GET /logout => to logout
